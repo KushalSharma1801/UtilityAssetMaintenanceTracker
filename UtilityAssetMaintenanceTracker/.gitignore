@@ -5,11 +5,11 @@
 *.userosscache
 *.sln.docstates
 
-# Build folders
+# Build
 bin/
 obj/
 
-# Logs and temp files
+# Logs/temp
 *.log
 *.cache
 *.tmp
@@ -25,12 +25,17 @@ packages/
 _ReSharper*/
 *.DotSettings.user
 
-# OS files
+# OS
 Thumbs.db
 Desktop.ini
 
-# Publish output
+# Publish
 publish/
 
-# Sensitive configs (optional)
+# Secrets
 appsettings.Development.json
+appsettings.*.json
+secrets.json
+
+# Optional
+*.db
