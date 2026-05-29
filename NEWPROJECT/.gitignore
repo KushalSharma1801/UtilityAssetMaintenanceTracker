@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build folders
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.cache
+*.tmp
+
+# NuGet
+packages/
+*.nupkg
+
+# VS Code
+.vscode/
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Publish output
+publish/
+
+# Sensitive configs (optional)
+appsettings.Development.json
